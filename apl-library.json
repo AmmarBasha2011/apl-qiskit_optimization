@@ -1,20 +1,20 @@
 {
-  "name": "qiskit_optimization",
-  "package": "qiskit-optimization",
-  "version": "1.0.0",
-  "title": "مكتبة qiskit_optimization — مكتبة qiskit_optimization للغة APL للغة APL",
-  "description": "مكتبة qiskit_optimization للغة APL. كلمات عربية للغة APL تلف حزمة qiskit_optimization.",
-  "entry": "qiskit_optimization_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "qiskit-optimization"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "qiskit_optimization"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-qiskit_optimization"
+ "name": "qiskit_optimization",
+ "package": "qiskit-optimization",
+ "version": "1.0.0",
+ "title": "مكتبة qiskit_optimization للغة APL",
+ "description": "مكتبة qiskit_optimization للغة APL. كلمات عربية للغة APL تلف حزمة qiskit_optimization.",
+ "entry": "qiskit_optimization_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "qiskit-optimization"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "qiskit_optimization"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-qiskit_optimization"
 }
